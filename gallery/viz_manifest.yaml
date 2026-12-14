@@ -2,242 +2,242 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-11-25'
+generated: '2026-12-14'
 rendered_with:
-  autolens: 2026.8.17.1
-  autogalaxy: 2026.8.17.1
-  autoarray: 2026.8.17.1
-  autofit: 2026.8.17.1
+  autolens: 2026.12.14.1
+  autogalaxy: 2026.12.14.1
+  autoarray: 2026.12.14.1
+  autofit: 2026.12.14.1
 figure_count: 106
 figures:
 - file: scripts/cluster/images/visualization/dataset.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: ''
-  bytes: 54683
-  sha256: fe424dfe87bad34ba8989cdd3eee4b2bf640dbe2c100984f5d109b7f6630a9be
+  bytes: 48881
+  sha256: 322ffa5e2e8d95d55d7433409986840fefd62f9c2252a8fc5ba1c4fcaffa3c15
 - file: scripts/cluster/images/visualization/fit.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: ''
-  bytes: 121680
-  sha256: 27c23d3a0903e9d64517abe3701d81f09942a3c01fec28a392ab8ceac9f1f07a
+  bytes: 117990
+  sha256: fa7a6357293b4ef5a5cb7278c1a7f7407c720edbd26371209ef0187b563cdff7
 - file: scripts/cluster/images/visualization/fit_image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: ''
-  bytes: 278606
-  sha256: 9fead5ed4bf46d1f28e3d3acf398e6deb2dd6bb0599ad64406240a2ff612838e
+  bytes: 273904
+  sha256: cce9afd567fceaf54e2b921b1697a7c704d7733be95a3f6e76c6285cd5be9347
 - file: scripts/cluster/images/visualization/image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: ''
-  bytes: 223180
-  sha256: 46b5115c2978501369575fbfd2c8739b88ce9d1b283eb9d7a6fbf0874d76ca6b
+  bytes: 215882
+  sha256: 9b80c9e73304d3fb9665301ecb373bdc6bbdb94aef6f6d7319aa742b954c2d55
 - file: scripts/cluster/images/visualization/point_0/dataset.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 45202
-  sha256: dba5cd0954f04ccce6f9d62dbe880cf0773b286dd65bb78bacf0f8590c884268
+  bytes: 39366
+  sha256: f285e5c808e80690ef7821ae171ad37b1b5dd137924a1befa2b738b7c9bd5789
 - file: scripts/cluster/images/visualization/point_0/fit.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 552219
-  sha256: 994b63a18449cd845ec1f03420f2ca40adf4e0ea8bc0acd5e32c0ff5b6093df7
+  bytes: 502336
+  sha256: da1ebfe7dc6edbe3e7f93bed12000c44c2f94a4ae81fe20397e0e9b57af64c60
 - file: scripts/cluster/images/visualization/point_0/fit_image_plane.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 559248
-  sha256: 0eee7a84e789cbed7ef39fa521e407fb811e9f7e1d6237679a13c9651755be54
+  bytes: 497578
+  sha256: 66b2266198c9a19a0a24965ff8e1109c5e7e0f5d748b0aadfb96f1fc78fa00e1
 - file: scripts/cluster/images/visualization/point_0/fit_image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 233475
-  sha256: 2d9045086db60c694d14f9a0e2f2cb55ed1eeb19f87dec26ba0895533688a795
+  bytes: 227386
+  sha256: 71a9f541e21d2dc308f567cc86bb8c65bd412bac27525fba73e332f0ca014cde
 - file: scripts/cluster/images/visualization/point_0/fit_per_image.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 159912
-  sha256: c3c49a9c3923e0483fa32404f1798c0385154abd0c2515f9ca75e3b545b87d7a
+  bytes: 168660
+  sha256: 943d72f635a7052772ce3c57ebe363c56352f263c990a77c93ef56111bef8892
 - file: scripts/cluster/images/visualization/point_0/image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 212299
-  sha256: 40e6350c6de9b9ab818732f4a266fa024cdbf23b626d4577cf551ad907efc9dd
+  bytes: 204225
+  sha256: ebfdf3331b3d8ca48b17a83742386ac0e67f64145cf0bf8e501ccdc2512cac84
 - file: scripts/cluster/images/visualization/point_0/point_solver.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 1659465
-  sha256: 84c881944ed07f2f1d07092e0f72b5ed48f658f6878f11a2b92e2309005fdb3f
+  bytes: 1463371
+  sha256: d0d9bf02017785ebc19fa57b4a6be9a3d062accc67baa77554552ed0f93a96d9
 - file: scripts/cluster/images/visualization/point_1/dataset.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 36745
-  sha256: 961ed4b35fc9745d43cc6a27e1950fe2e2a65557ec3af65a3922dd396ad5280c
+  bytes: 31252
+  sha256: c6f3ee50486d790cdbfad999c07f9735121e1cc9a8b04610e18786578dfa08f4
 - file: scripts/cluster/images/visualization/point_1/fit.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 531529
-  sha256: 9fcfdcf36906198c85022053cbc6c34adf3e2031ce89976f80db268e15a631b4
+  bytes: 392832
+  sha256: bd59cad646fcb29cf1b3a76d2cf8329293fb28ffecd9ecebd87bfd3b85f4aca2
 - file: scripts/cluster/images/visualization/point_1/fit_image_plane.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 546290
-  sha256: 1cec14041cfba78a3a34529648fb565ac586da11d6a1573ac95fc438926ab28e
+  bytes: 396266
+  sha256: 7539fd28ab4c79558442884c8d85883aaafc4f4e1a750a074bda8dd546b45f81
 - file: scripts/cluster/images/visualization/point_1/fit_image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 240067
-  sha256: 62982b52540b1273bb2009332b198378b77c48d6d0afbbce261b100bf3f66595
+  bytes: 235344
+  sha256: d02a6f121d243ad6e34cf8ff7aadf2273d354d8917d23e9ebce44a82ad47ccc9
 - file: scripts/cluster/images/visualization/point_1/fit_per_image.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 155680
-  sha256: d851e5dd019055eee25dd43d975edb258bfaa85d45da064809084134786eb8d1
+  bytes: 159283
+  sha256: 654c3d49eb40e19d66dcdc31aefbd3b1061eaad47172679aea77534b8400bfa7
 - file: scripts/cluster/images/visualization/point_1/image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 198904
-  sha256: 4cd7e3eab5a5b29ce5eaa5741b79172f980f41656a711fb7806e42013aaa5231
+  bytes: 191514
+  sha256: 86c2030ce16a227bc1e63e1cf8a6c29b4b5f19981f3cfbab8747270c63d9ccab
 - file: scripts/cluster/images/visualization/point_1/point_solver.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 499370
-  sha256: 482ad6ee947511074f0573140c502557c615964c4b6651b8c27d9f8a1f2edc76
+  bytes: 763271
+  sha256: 2d6ff75cfa0d8f02d462c45530b1a207d3e9b634e636cd33a20218356a7d8697
 - file: scripts/cluster_macs_j0416/images/visualization/210.4c_zoom.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 35145
-  sha256: e7d541f87ae5dd576bef4c376f3aacfbbef9dae9a3cbda92f2716ae900f4f36e
+  bytes: 34080
+  sha256: c0c86ca033acb8daf84c3d4f91e5c945bcaf1bc7126f6d64b3af4af4ab7d832b
 - file: scripts/cluster_macs_j0416/images/visualization/all_back_traced_images.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 28212
-  sha256: 54ea940b55b2757441377b8a53f3da11cd91a0ce6b9906d8f32188ac2244cbfc
+  bytes: 27695
+  sha256: 8685373bdb77a9fbe887d7bf2e33e1826f6fb745f4d1a92e09df432c38c33fa5
 - file: scripts/cluster_macs_j0416/images/visualization/overview.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 383908
-  sha256: 2a4ca482bff330f617764781da829ce4bf351b68b7b27614ffd95c98d6f58def
+  bytes: 385521
+  sha256: 389aa07e40b1efd7a5665a0f1739a1a8e3507006112607a5fc7b1f3af9de7876
 - file: scripts/cluster_macs_j0416/images/visualization/published_101.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 368352
-  sha256: e6aa1a688132b34d95417e23102af8c563cf2e72ea67435f2e1e5b50ae651011
+  bytes: 375415
+  sha256: 8537712d4bcfd7bec828b5dc6acfa21d01f88b5b9ec093a0727b4aa33c93f3ad
 - file: scripts/cluster_macs_j0416/images/visualization/published_14.1.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 422099
-  sha256: 48f5510b1d14041e4ef2e036492d58eb6f527c59cb2c0fe56dab8c65e72d11a3
+  bytes: 432801
+  sha256: 67fceb544ac24297966386009e66152505f0e78d682eed381feabf042ea5ba39
 - file: scripts/cluster_macs_j0416/images/visualization/ranking.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 23285
-  sha256: 6565c51e7a54552c8937f44f67f65e69e1c2e1e17853c2e9bda5aecffd453c45
+  bytes: 21490
+  sha256: 948d0bb63181e2317f88beffcb4f3e71d7f98c62fad8da64f1baa2d2cc2d2da2
 - file: scripts/cluster_macs_j0416/images/visualization/source_101.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 331982
-  sha256: 454049bc4e2f3a3dece25ccaf13fc24c5b5161ffa458a08ff58661335acf5ef7
+  bytes: 336681
+  sha256: 8c622c1d7c859ae46f58c41b572a7b333086673e7e6b96801f3e765622649b03
 - file: scripts/cluster_macs_j0416/images/visualization/source_14.1.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 448924
-  sha256: dfa644d221ddbd0f8a7606813dd06ed7ccc5aa2a39ee3bd8f6403f0be67fbc55
+  bytes: 458579
+  sha256: 4d7aa498b4787ed8c95305ac4cfa1f7ec3fc824ded4881660b79b192b97a3907
 - file: scripts/cluster_macs_j0416/images/visualization/source_210.4.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 319794
-  sha256: 0ef32202e8f9b0d73b249771195cd683e0b4c07a0d4cc33b8f9dc490c8d3b5d5
+  bytes: 319266
+  sha256: f5e5f831726279e3638070da9c8efba0b6339cda165865aa41fbb646ad976a24
 - file: scripts/cluster_pandora/images/visualization/dataset.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: ''
-  bytes: 119265
-  sha256: a968f18229c127fdbd4ef329902229f4a72e8238f9fb1096650b4380eb6f2a08
+  bytes: 115881
+  sha256: ee213f0c27fdaf0e292e0c2656a2e0938f3690432299dd9396826df914f5c5eb
 - file: scripts/cluster_pandora/images/visualization/fit.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: ''
-  bytes: 146889
-  sha256: 8dab26c57632d2e7d195ec4327b5841d5a0540f69b1c58b0477a67c46d7ae744
+  bytes: 144017
+  sha256: 6b9e82d4545ac68d0c3b9eb350ff52e8c6c013b361b79f6fe06f37967cf7eb1f
 - file: scripts/cluster_pandora/images/visualization/fit_image_with_points.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: ''
-  bytes: 430151
-  sha256: 02b798a1c7a5b802b28f008311b48652a16a082471079743cf7881491628a26c
+  bytes: 430060
+  sha256: a2f742645362a57449fc50a23bb19fbf17f47168ae8feff7ca740d36d6c72610
 - file: scripts/cluster_pandora/images/visualization/image_with_points.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: ''
-  bytes: 417067
-  sha256: f07f4262fd5a5e287190c3ef0e38844b9b9da1c4f8afe919705834e15b884e78
+  bytes: 412796
+  sha256: 5f1fc0eb6d17a1b779693125d84309b7e0f158708ec7638fe2ba82d00cecf915
 - file: scripts/cluster_pandora/images/visualization/point_0/fit.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: point_0
-  bytes: 392436
-  sha256: 3c169d29c6c99d077257bffba3e28e6c75ab79ecb6478b76d26547e84bd3603f
+  bytes: 298930
+  sha256: 61753982c3927dd199faced33bcd245f8b656785e64e5cab73fd8cad16d01761
 - file: scripts/cluster_pandora/images/visualization/point_1/fit.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: point_1
-  bytes: 399625
-  sha256: d06e5903c1fd20cab731a37e53d0b7240d4eddfc685ef53075f3219ceefcd866
+  bytes: 351400
+  sha256: 5de634a95aa0c498e4ce967bfec555f6e2d08d2c05b6d6aa43b4e96815959829
 - file: scripts/cluster_pandora/images/visualization/point_2/fit.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: point_2
-  bytes: 403265
-  sha256: 82523424f55425f5735aad2fd4f496b8fb02fcb370e7233b902abf5c63d51488
+  bytes: 354401
+  sha256: 1e41a47fd4c4812bdc855449bcbc4fb08cb675b5346a58c1905e3dc5470a5bd0
 - file: scripts/cluster_pandora/images/visualization/point_3/fit.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: point_3
-  bytes: 391994
-  sha256: df14c634854dc73c28d416684630b09fee3ec1b2e8383fd888cba7e58b68d0a9
+  bytes: 298627
+  sha256: ab66d4bceed8402b5b54685e9a09e1df76cfa757bf5be9f256b11ea8b3d900c9
 - file: scripts/cluster_pandora/images/visualization/point_4/fit.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: point_4
-  bytes: 386673
-  sha256: 2b3d7f05525a092eb062ee4669b5596f3be7aad6de3e2d1e188e8677bb31a48f
+  bytes: 292941
+  sha256: d02a54a14f92a04aada69e9220e36afb18b6922da3a2ba38fbdf989a0546f995
 - file: scripts/cluster_pandora/images/visualization/point_5/fit.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: point_5
-  bytes: 389921
-  sha256: a2a4fa06e29eda0f4b0ba362c58f18faea06cf70f9da6d25434e8841d865cea5
+  bytes: 295938
+  sha256: e9bdf7b3eee03bbe009e4370e1f79ec3b1decbd93bd21d0dcf3c69041e696e16
 - file: scripts/cluster_pandora/images/visualization/point_6/fit.png
   producer: scripts/cluster_pandora/visualization.py
   domain: cluster_pandora
   source: point_6
-  bytes: 407758
-  sha256: 80063a59bcfdc802e159d83d21a596e3749b0b51692c6e1f66dfce1adc944583
+  bytes: 359326
+  sha256: beb2f0d4d06d5ad3896d8c6581b71a5766cc7868a14bcbf54c189560be013c1f
 - file: scripts/group/images/visualization/dataset.png
   producer: scripts/group/visualization.py
   domain: group
@@ -260,38 +260,38 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: ''
-  bytes: 579176
-  sha256: 6f4432c7a0156ee19a3b69cb03de5cf070d02f99d316b4b3d746877129b7ef6f
+  bytes: 611313
+  sha256: 94a5c783ba1c3dbec9e3a3d8a18d1e5dc1e205e5885aac4c0fdf4209fba31a12
 - file: scripts/imaging/images/visualization/delaunay/fit.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 982085
-  sha256: fe8a964d231eabfd1d9959cd5427b8ab0119b323d2356d03c485943bd13322c2
+  bytes: 1075746
+  sha256: 8b8aae4e810b6361d05b8a3205ac06482863c9949cf3335b39124eaf0e8e092b
 - file: scripts/imaging/images/visualization/delaunay/fit_log10.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 4252481
-  sha256: f61fd15ceb2e30a37b4aa592a9446c86da7ecc2afe7c0695866ec1b2926a47fb
+  bytes: 4531473
+  sha256: 0d69889a1e20aa7fbaf830642ec389ea71549817ce74d8794a5171d4349ecc42
 - file: scripts/imaging/images/visualization/delaunay/fit_of_plane_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 185778
-  sha256: cbd0a54454bd108dfc36d0ef6fcf9b9c9d16a888539c662a0dc8f280ed6f0d2f
+  bytes: 180451
+  sha256: 61cda0f071a364c855410ea8029544d9a2a67952525bdf5b1056d39be995df0f
 - file: scripts/imaging/images/visualization/delaunay/fit_of_plane_1.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 270603
-  sha256: 9110c9460f5b65bc06adafb35c95637c950f07131af8d37cbf932bf6ccc4376d
+  bytes: 271235
+  sha256: 6cf122a8afa7dfb7c17b0b1b076ab469e7074916534dd519455ca5b05f5e2484
 - file: scripts/imaging/images/visualization/delaunay/galaxies.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 767292
-  sha256: 0c1905e05ad165a823ebc0c60526c70f8518b0e5d3fd4ed38b0c9321ca19c9d2
+  bytes: 767294
+  sha256: 7eca52d3da3205c0b961374bf5f85f2e9a0ac236a8e0f58477f70a4aac3b4a58
 - file: scripts/imaging/images/visualization/delaunay/galaxies_images.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -308,56 +308,56 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 678863
-  sha256: af26323608d8cec0d666cb74fee9fd99443cc164f85a371dbb75913dc4fc1e2d
+  bytes: 762750
+  sha256: 539e9e9e1a2026ae8c20808fb6174d012cbe9fbf8659cc3f393f26a6f168eb95
 - file: scripts/imaging/images/visualization/delaunay/mappings_1.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 317393
-  sha256: cbe9876cba2e4a3d8061451b26cf09d3e3621690e8da29b929f84e74eb71d6f6
+  bytes: 321068
+  sha256: 9b3740eae864a72c895673c68f3b27a7c34fe7b61911db1e28b38877757a62e9
 - file: scripts/imaging/images/visualization/delaunay/tracer.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 679258
-  sha256: 513d3cbbace8badc9ef9680d3701426cb44d1eec3c27cfbd8cf500afe5f0e294
+  bytes: 681859
+  sha256: 7a874cb61990621700834485bb3865fcc6c7daf760a23598f737cbe99ccbfb86
 - file: scripts/imaging/images/visualization/image_with_positions.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: ''
-  bytes: 56471
-  sha256: 9ff94e4e0e9402e6fad7aaf14b223e70114c89330e131bd0a63e69144ae6fd54
+  bytes: 56643
+  sha256: 9e15658aec3f3ab053920e8f5fc01ccb69a0f37561ccbd776b93d00fbdba9a87
 - file: scripts/imaging/images/visualization/parametric/fit.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 943763
-  sha256: f68d2eb823fb4621d46fbc04cb5ae563b2112c0fcf014adfb241a62ad24a31ba
+  bytes: 956325
+  sha256: a4bf858d3ac72f3e64191e95befafa69f774fb6e5acc993d0dba49acb1c740c1
 - file: scripts/imaging/images/visualization/parametric/fit_log10.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 4322734
-  sha256: 436d0abf6d140b579a0b2defbc879f3dff7edc55c87d95b4d7dd396dc9393769
+  bytes: 4526198
+  sha256: 11bb0892d8ff31f0da9b5585d377a7adba7a8a19ae1ba025fade2284eb17b9f3
 - file: scripts/imaging/images/visualization/parametric/fit_of_plane_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 178733
-  sha256: 374b11918489d939f7d16de61e1949c71e64e7a6886f571080efccd1396e57b9
+  bytes: 176444
+  sha256: 6631512a00f96222536cf6a1ce340ec2b876539162401aebe3a8158761ddbd3b
 - file: scripts/imaging/images/visualization/parametric/fit_of_plane_1.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 247144
-  sha256: 8f8459caefc41a089be61be095d02cd33e5b4a033cc3eef75e4b6a491bd04560
+  bytes: 247490
+  sha256: 0d0a802f1649fdf1544d814420ece5304942e9c2aa30ff41cd47251fa8694685
 - file: scripts/imaging/images/visualization/parametric/galaxies.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 770638
-  sha256: cce170b82d15645c03ab1c19afe031ea981850b1170ae8e10f5b10e129bc5164
+  bytes: 770641
+  sha256: 6050ecd4e9d8207378997c121133675634f7a23418fe00a892446e228460b1b3
 - file: scripts/imaging/images/visualization/parametric/galaxies_images.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -374,14 +374,14 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 306076
-  sha256: 21341688651869c7860bc708ee636b75c5aafe0558342a945a0506050440e45b
+  bytes: 306691
+  sha256: 7990526f52f088d06890b04483ab2c7148e1fae49d6f0cde5757f2b4275d843f
 - file: scripts/imaging/images/visualization/parametric/tracer.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 670189
-  sha256: 47c606a69029787e6cecbbba6e59deccc02482dab1b81bc601288f13e6cf945b
+  bytes: 670181
+  sha256: 4913b78a2f5327610f44a273f1b9e0c1dc469cbdc93b70f7f55dac722665bf0d
 - file: scripts/interferometer/images/visualization/adapt_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
@@ -392,26 +392,26 @@ figures:
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: ''
-  bytes: 195578
-  sha256: 5888d18a0dcb72f08ad442d88b6fbce20ca50c2804356013684862c2a240dd5c
+  bytes: 178655
+  sha256: e7a2a1c2a0e8ed6f7db54acd5733e002c939c55b975a00ba5297b73ea88bfaf0
 - file: scripts/interferometer/images/visualization/delaunay/fit.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 713180
-  sha256: 4f03147add9cbf65e47ea45190af132b4a79dff9e4fb80fa96d6e42efee7624b
+  bytes: 722109
+  sha256: c87b9c3ee48990c5a9cb32378c1d4fc670735c806ef6c0fe4cd6f3a86a450af4
 - file: scripts/interferometer/images/visualization/delaunay/fit_dirty_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 364218
-  sha256: d6c06aa35730dff79f00d2cdeb633191776cc9ea7de44b430b2d57784ba1dcef
+  bytes: 330910
+  sha256: 6f1b862c1e3185a657e6d296c7f9d029e93077d822bcf4c68e0c88d332ebe795
 - file: scripts/interferometer/images/visualization/delaunay/fit_real_space.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 116778
-  sha256: 69a571adef14f70a7b0bc44aa8dadfcaecb4a1a569c1c8ef03bfe017c9983ac6
+  bytes: 120781
+  sha256: 75eacd7bcb69f84dc0d35c146155e90ed1906c6a3c8720fc9abc5f04778d1e36
 - file: scripts/interferometer/images/visualization/delaunay/galaxies.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
@@ -434,38 +434,38 @@ figures:
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 586803
-  sha256: 14d1aea9e24895bc4bce7b20edbab314f426641e599d5d7f9202eb81a1af3358
+  bytes: 650486
+  sha256: c87730a3e61fd4eec9e002a11eb80cf7a1be24b53c3b536bd218c8d5904ba062
 - file: scripts/interferometer/images/visualization/delaunay/tracer.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 1016186
-  sha256: 701aea92d76b58ecceca49a0af39023ce4e0090b3d5ce01af56df4a2197d46a1
+  bytes: 1010902
+  sha256: 473119439a640a5e4f6eb50031b30ccd5a9e002b6cc142e28505d52ebd8d2073
 - file: scripts/interferometer/images/visualization/image_with_positions.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: ''
-  bytes: 75001
-  sha256: b02d4cc52f62fcac01fd74453f9b2a78fe19a9eba5eca51edc6b50dc3c12c59f
+  bytes: 75081
+  sha256: f7b96a6d42c211aeeb0afce22ae7fbe5bdb84dc727a60a8300fdf7f1d41efc36
 - file: scripts/interferometer/images/visualization/parametric/fit.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 780764
-  sha256: 1dcf86258c42a4380f115c709a5b3b828952b8ffbe6c0257eb8a083eef1988f1
+  bytes: 854978
+  sha256: 856179a9d4441ea9c14e6742c79f3c920dd4b04a3e6553d799cc716386cf6367
 - file: scripts/interferometer/images/visualization/parametric/fit_dirty_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 365968
-  sha256: 6a76a341ff0af4cebe8ec9a816fe3c60e388d09efa513d87d0fa30e1f39ed1df
+  bytes: 335555
+  sha256: bb0bed5a787bec4cb2caeee805ef4a839444d60b54bbee265de2f58a8a2a6e9a
 - file: scripts/interferometer/images/visualization/parametric/fit_real_space.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 173301
-  sha256: 768603311b18bb9262379f3e8c03331432cc08dff918b6bebcae03e45c2289db
+  bytes: 175337
+  sha256: 0bfcb9635f8c0f33a34beb1768f74e0e6217ffa72ceffa90237c6a03e18b2a73
 - file: scripts/interferometer/images/visualization/parametric/galaxies.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
@@ -488,44 +488,44 @@ figures:
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 1002413
-  sha256: 58f6e99efad7c05d962c59cd8b3a8d97147126db93d480b35b6325b4da31337e
+  bytes: 996752
+  sha256: 398f70d845af7756d63fe718abe2f94d920b1f9523829d22867abe489a76a051
 - file: scripts/interferometer_datacube/images/visualization/channel_0/dataset.png
   producer: scripts/interferometer_datacube/visualization.py
   domain: interferometer_datacube
   source: channel_0
-  bytes: 198966
-  sha256: 4e7c03ea01c9a8f8ef48ec9bfe47d9b662c37484e7f6d4aa7afd47c7f7724848
+  bytes: 175331
+  sha256: 5fbb14e06e44257311871afd09cf62584bdf19de3314efcf6664e79cd1f35e9f
 - file: scripts/interferometer_datacube/images/visualization/channel_0/fit.png
   producer: scripts/interferometer_datacube/visualization.py
   domain: interferometer_datacube
   source: channel_0
-  bytes: 741674
-  sha256: 0ec0aa8eb7217aec0877bc60832f2de9f6ccceaddde1e60d196a55d8fd61d336
+  bytes: 747726
+  sha256: 1fb0c1599f262de6b2ba66b2e7480af7c71b3ac148dd6c7bdaa06b19d87d7835
 - file: scripts/interferometer_datacube/images/visualization/channel_1/dataset.png
   producer: scripts/interferometer_datacube/visualization.py
   domain: interferometer_datacube
   source: channel_1
-  bytes: 202935
-  sha256: 4b7a238966cd09a3760d49110542ccbfadc78abcba6f40f7f6fbff87aa86ecb8
+  bytes: 175318
+  sha256: 0adf327be766459172dae37816e5a4e4db07101e3e1aa0ad828b01f0ab537b27
 - file: scripts/interferometer_datacube/images/visualization/channel_1/fit.png
   producer: scripts/interferometer_datacube/visualization.py
   domain: interferometer_datacube
   source: channel_1
-  bytes: 735989
-  sha256: 07640a6fd625de9d7911e11aa30cc2fd0d5bb7e45401eeaadd7e39c527a67f0e
+  bytes: 748480
+  sha256: a77c31b101c2245bc3251c3b0716c40870f73515145ec45e50d74f8dcab6ffdb
 - file: scripts/interferometer_datacube/images/visualization/channel_2/dataset.png
   producer: scripts/interferometer_datacube/visualization.py
   domain: interferometer_datacube
   source: channel_2
-  bytes: 197310
-  sha256: 26359d7ff3335236bb8cbb9a23f42801013283d12bd0d37f380b441b5fa7d6f8
+  bytes: 176395
+  sha256: 91d529455e935694f1e6a96d768f87dc8287e692aec6a294783931f862a67647
 - file: scripts/interferometer_datacube/images/visualization/channel_2/fit.png
   producer: scripts/interferometer_datacube/visualization.py
   domain: interferometer_datacube
   source: channel_2
-  bytes: 736394
-  sha256: 76003afa0c08667dc98a683d25ec4675b229bcba95bfedbee8365103940d811c
+  bytes: 747918
+  sha256: f11130ed5da21140de0ce0a775c481f79e8c7fa6a731100f527077f21de91c92
 - file: scripts/multi_dataset/images/visualization/g/dataset.png
   producer: scripts/multi_dataset/visualization.py
   domain: multi_dataset
@@ -566,20 +566,20 @@ figures:
   producer: scripts/point_source_image_chi_squared/visualization.py
   domain: point_source_image_chi_squared
   source: ''
-  bytes: 43348
-  sha256: 676c33822e0233077820e5604f6a82a8827a137023926eff8d24644b53176cc7
+  bytes: 39088
+  sha256: 19c1e818be8c55aedcc10539e921cb66492c1aa55afb9ce028ac662fec977dd5
 - file: scripts/point_source_image_chi_squared/images/visualization/fit.png
   producer: scripts/point_source_image_chi_squared/visualization.py
   domain: point_source_image_chi_squared
   source: ''
-  bytes: 71627
-  sha256: 9815a450d637018e4ddca9aaa46e615c448af4a57132c69b74f7e99b6fda107b
+  bytes: 68771
+  sha256: 81ecb88722543e97f90263238a5c6cc1ba996e4f6c08157460307f0f0b73ecf6
 - file: scripts/point_source_image_chi_squared/images/visualization/fit_image_with_points.png
   producer: scripts/point_source_image_chi_squared/visualization.py
   domain: point_source_image_chi_squared
   source: ''
-  bytes: 89904
-  sha256: 5ac2a90bb263385e76421099e2be9cb8aa8c04535d5a5d92c73f8cf059ad43e9
+  bytes: 89164
+  sha256: f8a6c55dabc04a44d387230020b2b347c436863d747fe8a226a59d2de54ddde7
 - file: scripts/point_source_image_chi_squared/images/visualization/fit_per_image.png
   producer: scripts/point_source_image_chi_squared/visualization.py
   domain: point_source_image_chi_squared
@@ -590,38 +590,38 @@ figures:
   producer: scripts/point_source_image_chi_squared/visualization.py
   domain: point_source_image_chi_squared
   source: ''
-  bytes: 63242
-  sha256: b8ff1be9bc949163ef0730fd3d189635c332899a3e8defcd7cf9bf6dd1280478
+  bytes: 62068
+  sha256: 38316d6b0817dee3261f9d57c86ff4c3e72ddaf68d938d714ae8f4c0db87bd80
 - file: scripts/point_source_image_chi_squared/images/visualization/point_solver.png
   producer: scripts/point_source_image_chi_squared/visualization.py
   domain: point_source_image_chi_squared
   source: ''
-  bytes: 1120186
-  sha256: edd34ecda323f3affe958ccf1382d50c8e6752768c4953844ac09daa2b130cd5
+  bytes: 807120
+  sha256: d14706750249a57a8e249c5d3e9929d72dbf9079b9fc5883e07ec9360e4a8df2
 - file: scripts/point_source_image_chi_squared/images/visualization/teaching/point_solver.png
   producer: scripts/point_source_image_chi_squared/visualization.py
   domain: point_source_image_chi_squared
   source: teaching
-  bytes: 439864
-  sha256: ce0d969379384fe0741ec8ab840441fcb272c28d8ee44361f22a9f55785cdcdd
+  bytes: 476120
+  sha256: 30bba6b73162face4f9c1e01b6c1ee816874975096c9bcbbae805b2d5e42f704
 - file: scripts/point_source_source_chi_squared/images/visualization/dataset.png
   producer: scripts/point_source_source_chi_squared/visualization.py
   domain: point_source_source_chi_squared
   source: ''
-  bytes: 43348
-  sha256: 676c33822e0233077820e5604f6a82a8827a137023926eff8d24644b53176cc7
+  bytes: 39088
+  sha256: 19c1e818be8c55aedcc10539e921cb66492c1aa55afb9ce028ac662fec977dd5
 - file: scripts/point_source_source_chi_squared/images/visualization/fit.png
   producer: scripts/point_source_source_chi_squared/visualization.py
   domain: point_source_source_chi_squared
   source: ''
-  bytes: 67312
-  sha256: 8543a1c57f39281b2fd7861a81acf151e2276ed7614f67993bdfe6fa7e4c7c1c
+  bytes: 63914
+  sha256: 6c4b14ea6509f09617ac75b837fdd52cd5098c11ed484c992c17957fde8f2857
 - file: scripts/point_source_source_chi_squared/images/visualization/fit_image_with_points.png
   producer: scripts/point_source_source_chi_squared/visualization.py
   domain: point_source_source_chi_squared
   source: ''
-  bytes: 89878
-  sha256: 5763e2eee736623640285ec697076876f6ffaac0e2fc8cfd5dbaeb582013c1e6
+  bytes: 88926
+  sha256: 01a0e66bd8aae8ffc7586d5324efa557881f68e89ab604ad6af759de4af023fd
 - file: scripts/point_source_source_chi_squared/images/visualization/fit_per_image.png
   producer: scripts/point_source_source_chi_squared/visualization.py
   domain: point_source_source_chi_squared
@@ -632,8 +632,8 @@ figures:
   producer: scripts/point_source_source_chi_squared/visualization.py
   domain: point_source_source_chi_squared
   source: ''
-  bytes: 63242
-  sha256: b8ff1be9bc949163ef0730fd3d189635c332899a3e8defcd7cf9bf6dd1280478
+  bytes: 62068
+  sha256: 38316d6b0817dee3261f9d57c86ff4c3e72ddaf68d938d714ae8f4c0db87bd80
 - file: scripts/weak/images/visualization/dataset.png
   producer: scripts/weak/visualization.py
   domain: weak

@@ -41,7 +41,6 @@
                             "type": "instance",
                             "class_path": "autogalaxy.profiles.light.standard.sersic.Sersic",
                             "arguments": {
-                                "sersic_index": 4.0,
                                 "ell_comps": {
                                     "type": "tuple",
                                     "values": [
@@ -49,6 +48,8 @@
                                         3.2227547345982974e-18
                                     ]
                                 },
+                                "intensity": 1.5,
+                                "sersic_index": 4.0,
                                 "effective_radius": 0.8,
                                 "centre": {
                                     "type": "tuple",
@@ -56,8 +57,7 @@
                                         0.0,
                                         0.0
                                     ]
-                                },
-                                "intensity": 1.5
+                                }
                             }
                         },
                         "mass": {
@@ -94,14 +94,14 @@
                             "class_path": "autogalaxy.profiles.light.standard.exponential.ExponentialSph",
                             "arguments": {
                                 "effective_radius": 0.3,
+                                "intensity": 1.0,
                                 "centre": {
                                     "type": "tuple",
                                     "values": [
                                         2.2,
                                         1.6
                                     ]
-                                },
-                                "intensity": 1.0
+                                }
                             }
                         }
                     }
@@ -116,7 +116,6 @@
                             "type": "instance",
                             "class_path": "autogalaxy.profiles.light.standard.sersic_core.SersicCore",
                             "arguments": {
-                                "sersic_index": 1.0,
                                 "ell_comps": {
                                     "type": "tuple",
                                     "values": [
@@ -124,18 +123,19 @@
                                         -0.05555555555555551
                                     ]
                                 },
-                                "effective_radius": 0.1,
-                                "gamma": 0.25,
                                 "radius_break": 0.025,
                                 "alpha": 3.0,
+                                "sersic_index": 1.0,
+                                "intensity": 0.7,
+                                "gamma": 0.25,
+                                "effective_radius": 0.1,
                                 "centre": {
                                     "type": "tuple",
                                     "values": [
                                         0.0,
                                         0.0
                                     ]
-                                },
-                                "intensity": 0.7
+                                }
                             }
                         }
                     }

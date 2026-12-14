@@ -2,7 +2,23 @@
     "type": "instance",
     "class_path": "autolens.point.dataset.PointDataset",
     "arguments": {
-        "fluxes_noise_map": null,
+        "positions_noise_map": {
+            "type": "instance",
+            "class_path": "autoarray.structures.arrays.irregular.ArrayIrregular",
+            "arguments": {
+                "values": {
+                    "type": "ndarray",
+                    "array": [
+                        0.005,
+                        0.005,
+                        0.005,
+                        0.005
+                    ],
+                    "dtype": "float64"
+                }
+            }
+        },
+        "name": "point_0",
         "fluxes": null,
         "positions": {
             "type": "instance",
@@ -32,25 +48,10 @@
                 }
             }
         },
-        "name": "point_0",
         "time_delays": null,
-        "redshift": null,
+        "fluxes_noise_map": null,
         "time_delays_noise_map": null,
-        "positions_noise_map": {
-            "type": "instance",
-            "class_path": "autoarray.structures.arrays.irregular.ArrayIrregular",
-            "arguments": {
-                "values": {
-                    "type": "ndarray",
-                    "array": [
-                        0.005,
-                        0.005,
-                        0.005,
-                        0.005
-                    ],
-                    "dtype": "float64"
-                }
-            }
-        }
+        "image_ids": null,
+        "redshift": null
     }
 }

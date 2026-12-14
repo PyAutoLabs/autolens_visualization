@@ -2,9 +2,7 @@
     "type": "instance",
     "class_path": "autolens.point.dataset.PointDataset",
     "arguments": {
-        "time_delays": null,
-        "redshift": 1.0,
-        "fluxes_noise_map": null,
+        "time_delays_noise_map": null,
         "positions": {
             "type": "instance",
             "class_path": "autoarray.structures.grids.irregular_2d.Grid2DIrregular",
@@ -37,8 +35,11 @@
                 }
             }
         },
+        "image_ids": null,
+        "time_delays": null,
         "fluxes": null,
-        "time_delays_noise_map": null,
+        "fluxes_noise_map": null,
+        "redshift": 1.0,
         "positions_noise_map": {
             "type": "instance",
             "class_path": "autoarray.structures.arrays.irregular.ArrayIrregular",

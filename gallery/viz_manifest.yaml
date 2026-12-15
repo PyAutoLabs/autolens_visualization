@@ -2,12 +2,12 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-14'
+generated: '2026-12-15'
 rendered_with:
-  autolens: 2026.12.14.1
-  autogalaxy: 2026.12.14.1
-  autoarray: 2026.12.14.1
-  autofit: 2026.12.14.1
+  autolens: 2026.12.15.1
+  autogalaxy: 2026.12.15.1
+  autoarray: 2026.12.15.1
+  autofit: 2026.12.15.1
 figure_count: 106
 figures:
 - file: scripts/cluster/images/visualization/dataset.png
@@ -128,8 +128,8 @@ figures:
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
   source: ''
-  bytes: 27695
-  sha256: 8685373bdb77a9fbe887d7bf2e33e1826f6fb745f4d1a92e09df432c38c33fa5
+  bytes: 27713
+  sha256: 3d08211bd63a6704e3e815ad3737342fe7d0ae64cdcf7d3c8334be3f469dceb0
 - file: scripts/cluster_macs_j0416/images/visualization/overview.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
@@ -266,14 +266,14 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 1075746
-  sha256: 8b8aae4e810b6361d05b8a3205ac06482863c9949cf3335b39124eaf0e8e092b
+  bytes: 1075431
+  sha256: 54afbb751ac39ac75dfa36525f83bf761fd63fc5191a1e4916d8baa1b993bf3f
 - file: scripts/imaging/images/visualization/delaunay/fit_log10.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 4531473
-  sha256: 0d69889a1e20aa7fbaf830642ec389ea71549817ce74d8794a5171d4349ecc42
+  bytes: 4531336
+  sha256: 1a446b0ecd2c7db7cc90caed2ed83134aad27f1e5f9f32d3e2a59f8d878df9ae
 - file: scripts/imaging/images/visualization/delaunay/fit_of_plane_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -284,14 +284,14 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 271235
-  sha256: 6cf122a8afa7dfb7c17b0b1b076ab469e7074916534dd519455ca5b05f5e2484
+  bytes: 270877
+  sha256: 6c1b0ecf23a93338f1d5b408378a25a5cf1f011854d700e734d538178f40f99c
 - file: scripts/imaging/images/visualization/delaunay/galaxies.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 767294
-  sha256: 7eca52d3da3205c0b961374bf5f85f2e9a0ac236a8e0f58477f70a4aac3b4a58
+  bytes: 767306
+  sha256: fc83fc3118ef988f1ae05efa3e47e75b76897f9b2c869929483b4951d9d87077
 - file: scripts/imaging/images/visualization/delaunay/galaxies_images.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -308,20 +308,20 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 762750
-  sha256: 539e9e9e1a2026ae8c20808fb6174d012cbe9fbf8659cc3f393f26a6f168eb95
+  bytes: 762499
+  sha256: 63d9b5f684d41b418b8a7b0112c2350a25586da52d5583b0342d868da1bb41c3
 - file: scripts/imaging/images/visualization/delaunay/mappings_1.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 321068
-  sha256: 9b3740eae864a72c895673c68f3b27a7c34fe7b61911db1e28b38877757a62e9
+  bytes: 320884
+  sha256: 8514f9b15b1a4a92a881fbfc5adb4a5a201f3d88f9709bf8ee78595b92ca2545
 - file: scripts/imaging/images/visualization/delaunay/tracer.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 681859
-  sha256: 7a874cb61990621700834485bb3865fcc6c7daf760a23598f737cbe99ccbfb86
+  bytes: 681446
+  sha256: 63aa39ecc4e18fb6e36cdf5bf704bdc87f6deb68d609496fcd6fb75e602e9b14
 - file: scripts/imaging/images/visualization/image_with_positions.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -338,8 +338,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 4526198
-  sha256: 11bb0892d8ff31f0da9b5585d377a7adba7a8a19ae1ba025fade2284eb17b9f3
+  bytes: 4526165
+  sha256: 0e86962c2a9651c6eb0f570d0d30536fd1d3d195492a514b6fb0e08b723edeb3
 - file: scripts/imaging/images/visualization/parametric/fit_of_plane_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -356,8 +356,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 770641
-  sha256: 6050ecd4e9d8207378997c121133675634f7a23418fe00a892446e228460b1b3
+  bytes: 770650
+  sha256: 1fdd386c236ece69d5a7c848977455bef9fa321faf86cf9e44c66e4412e255ba
 - file: scripts/imaging/images/visualization/parametric/galaxies_images.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -380,8 +380,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 670181
-  sha256: 4913b78a2f5327610f44a273f1b9e0c1dc469cbdc93b70f7f55dac722665bf0d
+  bytes: 670198
+  sha256: fc49cd49b5b77acd472eeec0224f63860eede43d78b0cfd6cc1c074745ab2b59
 - file: scripts/interferometer/images/visualization/adapt_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
@@ -434,14 +434,14 @@ figures:
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 650486
-  sha256: c87730a3e61fd4eec9e002a11eb80cf7a1be24b53c3b536bd218c8d5904ba062
+  bytes: 650465
+  sha256: 16d60d78c75e75f10f9ab50039198a356f022c1d24d912aa2fa94acb78b4e05f
 - file: scripts/interferometer/images/visualization/delaunay/tracer.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 1010902
-  sha256: 473119439a640a5e4f6eb50031b30ccd5a9e002b6cc142e28505d52ebd8d2073
+  bytes: 1010893
+  sha256: ae72f2addacb5992c5655768392bd0f9a8c93aaa7161d00ee5117bfe163e60ae
 - file: scripts/interferometer/images/visualization/image_with_positions.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
@@ -488,8 +488,8 @@ figures:
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 996752
-  sha256: 398f70d845af7756d63fe718abe2f94d920b1f9523829d22867abe489a76a051
+  bytes: 996759
+  sha256: 3faa428f94367888f4a218b2aa3cea773fc6cced4315ec4c361b13f7992a0af8
 - file: scripts/interferometer_datacube/images/visualization/channel_0/dataset.png
   producer: scripts/interferometer_datacube/visualization.py
   domain: interferometer_datacube
@@ -542,8 +542,8 @@ figures:
   producer: scripts/multi_dataset/visualization.py
   domain: multi_dataset
   source: r
-  bytes: 406363
-  sha256: b397c147624c57f1a23e47c7a14ba19167d76994e97601905b45079237ea1d57
+  bytes: 406338
+  sha256: 27b2e3029456fff016cd4e456d5a2496cc1f56b7a0a63a003a8449bd0362edd8
 - file: scripts/multi_dataset/images/visualization/r/fit.png
   producer: scripts/multi_dataset/visualization.py
   domain: multi_dataset

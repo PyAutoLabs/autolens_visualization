@@ -2,12 +2,12 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-16'
+generated: '2026-12-17'
 rendered_with:
-  autolens: 2026.12.16.1
-  autogalaxy: 2026.12.16.1
-  autoarray: 2026.12.16.1
-  autofit: 2026.12.16.1
+  autolens: 2026.12.17.1
+  autogalaxy: 2026.12.17.1
+  autoarray: 2026.12.17.1
+  autofit: 2026.12.17.1
 figure_count: 106
 figures:
 - file: scripts/cluster/images/visualization/dataset.png
@@ -20,14 +20,14 @@ figures:
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: ''
-  bytes: 117990
-  sha256: fa7a6357293b4ef5a5cb7278c1a7f7407c720edbd26371209ef0187b563cdff7
+  bytes: 118016
+  sha256: 740f62f2b42be586b07991c6982650ad236ec058b592a1e8f0aacf9af9a39cc7
 - file: scripts/cluster/images/visualization/fit_image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: ''
-  bytes: 273904
-  sha256: cce9afd567fceaf54e2b921b1697a7c704d7733be95a3f6e76c6285cd5be9347
+  bytes: 273905
+  sha256: e075ba4d471a75840c3f75f2418fbdff714bd1b39acaa049b2212fd5c36087d3
 - file: scripts/cluster/images/visualization/image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
@@ -56,14 +56,14 @@ figures:
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 227386
-  sha256: 71a9f541e21d2dc308f567cc86bb8c65bd412bac27525fba73e332f0ca014cde
+  bytes: 227384
+  sha256: a819547bf3a32abd26058c028c3fb97194edea8d30523d1e513bb60032758f96
 - file: scripts/cluster/images/visualization/point_0/fit_per_image.png
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 168660
-  sha256: 943d72f635a7052772ce3c57ebe363c56352f263c990a77c93ef56111bef8892
+  bytes: 168682
+  sha256: 6478cbfd7b445e1a1b90cefa1ab824cbc4280ea0af7dd04fa328f866cf0195a2
 - file: scripts/cluster/images/visualization/point_0/image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
@@ -74,8 +74,8 @@ figures:
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_0
-  bytes: 1463371
-  sha256: d0d9bf02017785ebc19fa57b4a6be9a3d062accc67baa77554552ed0f93a96d9
+  bytes: 1463385
+  sha256: b67957cf9c3d8b7b5935d5be9ab30cbc5f7110666a013007732a1d37bd364f41
 - file: scripts/cluster/images/visualization/point_1/dataset.png
   producer: scripts/cluster/visualization.py
   domain: cluster
@@ -104,8 +104,8 @@ figures:
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 159283
-  sha256: 654c3d49eb40e19d66dcdc31aefbd3b1061eaad47172679aea77534b8400bfa7
+  bytes: 159285
+  sha256: e25a7ef9fbd4dfaa0ff3416533a1775f77f78d8118cb8efcbe403a61c852c119
 - file: scripts/cluster/images/visualization/point_1/image_with_points.png
   producer: scripts/cluster/visualization.py
   domain: cluster
@@ -116,8 +116,8 @@ figures:
   producer: scripts/cluster/visualization.py
   domain: cluster
   source: point_1
-  bytes: 763271
-  sha256: 2d6ff75cfa0d8f02d462c45530b1a207d3e9b634e636cd33a20218356a7d8697
+  bytes: 763301
+  sha256: 257eb419f93e77a238a8aa525e56e89f50d693eaf3b04f6f5cd5b5734a0bb3eb
 - file: scripts/cluster_macs_j0416/images/visualization/210.4c_zoom.png
   producer: scripts/cluster_macs_j0416/visualization.py
   domain: cluster_macs_j0416
@@ -626,8 +626,8 @@ figures:
   producer: scripts/point_source_source_chi_squared/visualization.py
   domain: point_source_source_chi_squared
   source: ''
-  bytes: 208352
-  sha256: 501333396beb9fa2ae7cf828655d2d1482e3227118c231d2ea9eb579adf74f39
+  bytes: 208350
+  sha256: f1351a5c5fbb1763b5d32bb3830677224e7c209c00e2ad161fd55dec2d78bd6a
 - file: scripts/point_source_source_chi_squared/images/visualization/image_with_points.png
   producer: scripts/point_source_source_chi_squared/visualization.py
   domain: point_source_source_chi_squared

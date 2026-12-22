@@ -2,12 +2,12 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-20'
+generated: '2026-12-22'
 rendered_with:
-  autolens: 2026.12.20.1
-  autogalaxy: 2026.12.20.1
-  autoarray: 2026.12.20.1
-  autofit: 2026.12.20.1
+  autolens: 2026.12.22.1
+  autogalaxy: 2026.12.22.1
+  autoarray: 2026.12.22.1
+  autofit: 2026.12.22.1
 figure_count: 106
 figures:
 - file: scripts/cluster/images/visualization/dataset.png
@@ -266,14 +266,14 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 1075727
-  sha256: 7378c4c2ddcb05034ff816f8a969071ccbdfc38bfc4bb72e664e51a9849b47b5
+  bytes: 1075431
+  sha256: 54afbb751ac39ac75dfa36525f83bf761fd63fc5191a1e4916d8baa1b993bf3f
 - file: scripts/imaging/images/visualization/delaunay/fit_log10.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 4531309
-  sha256: c517d9f3387a10f46613a0a77b55c4e678b492581349b058b33e65638e8066b8
+  bytes: 4531336
+  sha256: 1a446b0ecd2c7db7cc90caed2ed83134aad27f1e5f9f32d3e2a59f8d878df9ae
 - file: scripts/imaging/images/visualization/delaunay/fit_of_plane_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -284,8 +284,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 271143
-  sha256: 35ec920c1137402c30eee669bb344bed875dda701e97bf1274251b9161bc7188
+  bytes: 270877
+  sha256: 6c1b0ecf23a93338f1d5b408378a25a5cf1f011854d700e734d538178f40f99c
 - file: scripts/imaging/images/visualization/delaunay/galaxies.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -308,20 +308,20 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 762809
-  sha256: 8501af2601cfa401c473e1e966b917aed17393206bbd302e657b6f4141115b36
+  bytes: 762499
+  sha256: 63d9b5f684d41b418b8a7b0112c2350a25586da52d5583b0342d868da1bb41c3
 - file: scripts/imaging/images/visualization/delaunay/mappings_1.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 320998
-  sha256: ce1e96831984477e64eeea506e8a98489313e4a8def59862046358beac7ef607
+  bytes: 320581
+  sha256: e072d7badd7097ff26114e0e4b4d283056c3c901f52a440e93c77743e79c8054
 - file: scripts/imaging/images/visualization/delaunay/tracer.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 681663
-  sha256: a585ee5c470841eb665b6765ad32715f7a24af76ef059cb6d148330611d7f35d
+  bytes: 681446
+  sha256: 63aa39ecc4e18fb6e36cdf5bf704bdc87f6deb68d609496fcd6fb75e602e9b14
 - file: scripts/imaging/images/visualization/image_with_positions.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -338,8 +338,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 4526158
-  sha256: 78aa701f315166e76a800d51c1b584eedf614932a4fa6221146230261516d342
+  bytes: 4526165
+  sha256: 0e86962c2a9651c6eb0f570d0d30536fd1d3d195492a514b6fb0e08b723edeb3
 - file: scripts/imaging/images/visualization/parametric/fit_of_plane_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -434,8 +434,8 @@ figures:
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 650444
-  sha256: f74a2870eeb12502f08a23564f23e71caad7b7478633dc5f969a992d5daf4889
+  bytes: 650465
+  sha256: 16d60d78c75e75f10f9ab50039198a356f022c1d24d912aa2fa94acb78b4e05f
 - file: scripts/interferometer/images/visualization/delaunay/tracer.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
@@ -542,8 +542,8 @@ figures:
   producer: scripts/multi_dataset/visualization.py
   domain: multi_dataset
   source: r
-  bytes: 406363
-  sha256: b397c147624c57f1a23e47c7a14ba19167d76994e97601905b45079237ea1d57
+  bytes: 406338
+  sha256: 27b2e3029456fff016cd4e456d5a2496cc1f56b7a0a63a003a8449bd0362edd8
 - file: scripts/multi_dataset/images/visualization/r/fit.png
   producer: scripts/multi_dataset/visualization.py
   domain: multi_dataset

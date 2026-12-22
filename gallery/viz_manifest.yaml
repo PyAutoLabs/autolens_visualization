@@ -608,8 +608,8 @@ figures:
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
   source: ''
-  bytes: 500815
-  sha256: cabff3e78f85f595bfba9a7f13db231c9acb1cbd9bf374ece9c4d7ccb498e9f0
+  bytes: 820053
+  sha256: 7313dd0f31ecb8d943b7ad346ab9d77f2360262b86f8a914d6d772d06b2ce700
 - file: scripts/multi_dataset_joint/images/visualization/footprints.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint

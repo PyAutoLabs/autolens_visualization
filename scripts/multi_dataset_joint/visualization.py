@@ -2,7 +2,7 @@
 Visualization: Multi-Dataset Joint
 ==================================
 
-Renders every figure ``VisualizerImagingJoint`` writes for a joint fit of four same-wavelength
+Renders the figures ``VisualizerImagingJoint`` writes for a joint fit of four same-wavelength
 exposures, which reconstructs one Delaunay source from all of them, so the latest version of
 each lives in git (``GALLERY.md``).
 

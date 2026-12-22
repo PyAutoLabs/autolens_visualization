@@ -8,7 +8,7 @@ rendered_with:
   autogalaxy: 2026.12.22.1
   autoarray: 2026.12.22.1
   autofit: 2026.12.22.1
-figure_count: 117
+figure_count: 118
 figures:
 - file: scripts/cluster/images/visualization/dataset.png
   producer: scripts/cluster/visualization.py
@@ -602,8 +602,14 @@ figures:
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
   source: ''
-  bytes: 3337286
-  sha256: 463bca0448e3dd0d857c613542d5f073ff20327bbfeadf7058a47ba3c6d2c2b4
+  bytes: 2728093
+  sha256: 475e35587892e4504988b452221e4380c57383b9df24eb0ce5fbea6bd9363bfa
+- file: scripts/multi_dataset_joint/images/visualization/fit_stack.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: ''
+  bytes: 500815
+  sha256: cabff3e78f85f595bfba9a7f13db231c9acb1cbd9bf374ece9c4d7ccb498e9f0
 - file: scripts/multi_dataset_joint/images/visualization/footprints.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint

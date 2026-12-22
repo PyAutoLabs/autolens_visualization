@@ -515,6 +515,10 @@ Most figures are outputs that the PyAutoLens visualizers (`VisualizerImaging`, `
 
 #### multi_dataset_joint / visualization / top level
 
+##### fit_combined
+
+![fit_combined](scripts/multi_dataset_joint/images/visualization/fit_combined.png)
+
 ##### footprints
 
 ![footprints](scripts/multi_dataset_joint/images/visualization/footprints.png)
@@ -522,10 +526,6 @@ Most figures are outputs that the PyAutoLens visualizers (`VisualizerImaging`, `
 ##### inversion_joint
 
 ![inversion_joint](scripts/multi_dataset_joint/images/visualization/inversion_joint.png)
-
-##### joint_source
-
-![joint_source](scripts/multi_dataset_joint/images/visualization/joint_source.png)
 
 #### multi_dataset_joint / visualization / dataset_0/
 

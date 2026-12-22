@@ -38,7 +38,7 @@ mirroring `autolens_workspace` (a variant gets its own folder):
 | `cluster_pandora` | `visualization.py` | Four cluster overviews and seven source-plane family fits on the registered [Abell 2744 HST cutout](dataset/cluster/a2744/README.md) |
 | `cluster_macs_j0416` | `visualization.py` | Nine [MACS J0416 family diagnostics](scripts/cluster_macs_j0416/README.md), including catalogue-labelled source-plane fits and published image-plane offsets |
 | `multi_dataset` | `visualization.py` | `dataset.png` + `fit.png` per band |
-| `multi_dataset_joint` | `visualization.py` | a joint fit of four exposures: `joint_source.png`, `inversion_joint.png`, `footprints.png`, and `dataset.png` + `fit.png` per exposure |
+| `multi_dataset_joint` | `visualization.py` | a joint fit of four exposures: `fit_combined.png`, `inversion_joint.png`, `footprints.png`, and `dataset.png` + `fit.png` per exposure |
 | `weak` | `visualization.py` | `dataset.png` + `fit.png` |
 
 The simulated examples show what the visualizers (`VisualizerImaging`, `VisualizerInterferometer`,

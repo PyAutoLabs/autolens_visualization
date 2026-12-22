@@ -9,9 +9,9 @@ each lives in git (``GALLERY.md``).
 Output tree (wiped at the start of every run)::
 
     scripts/multi_dataset_joint/images/visualization/
-        joint_source.png             the reconstruction and its errors, above every exposure's residuals
-        inversion_joint.png          the reconstruction, regularization weights and mesh
-        footprints.png               every exposure's mask border in the reference frame
+        fit_combined.png             one row per exposure, with the one shared source at the top right
+        inversion_joint.png          the reconstruction, its noise map, regularization weights and mesh
+        footprints.png               the outline of every exposure's mask in the reference frame
         dataset_<i>/dataset.png      <- visualize_before_fit
         dataset_<i>/fit.png          <- visualize
 

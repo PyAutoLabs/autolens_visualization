@@ -43,6 +43,8 @@ scripts/
   cluster/visualization.py              VisualizerPoint, multi-plane: cluster overviews,
                                         point_<i>/{dataset,fit,fit_image_plane}.png and extras
   multi_dataset/visualization.py        VisualizerImaging per band: <band>/{dataset,fit}.png
+  multi_dataset_joint/visualization.py  VisualizerImagingJoint, one Delaunay source from four exposures:
+                                        joint figures + dataset_<i>/{dataset,fit}.png
   weak/visualization.py                 VisualizerWeak
   misc/simulators/                      one simulator per dataset (regenerate datasets)
   misc/test/                            hermetic pytest for the gallery builder
@@ -171,7 +173,7 @@ dataset is registered in `_viz_cli.DATASETS` (directory, simulator stem, sentine
    to `scripts/<domain>/images/visualization/`.
 4. Sub-datasets of one producer (bands, channels, planes) are sub-folders of its image dir.
    Variants may share a dataset (both point-source producers read `dataset/point_source/simple`).
-   Add the domain to PyAutoEyes' `DOMAIN_ORDER` so it sorts canonically on the dashboard.
+   PyAutoEyes needs no change: it lists every domain in the manifest, alphabetically.
 5. Run `bash gallery/gallery_run.sh --all` and commit the PNGs + `GALLERY.md` +
    `gallery/viz_manifest.yaml`.
 

@@ -8,7 +8,7 @@ rendered_with:
   autogalaxy: 2026.12.22.1
   autoarray: 2026.12.22.1
   autofit: 2026.12.22.1
-figure_count: 106
+figure_count: 118
 figures:
 - file: scripts/cluster/images/visualization/dataset.png
   producer: scripts/cluster/visualization.py
@@ -550,6 +550,78 @@ figures:
   source: r
   bytes: 635620
   sha256: 8ecc7e7306080700631e5251dfc6a98a773e88dceb870cfbd898d245ad314ed2
+- file: scripts/multi_dataset_joint/images/visualization/dataset_0/dataset.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: dataset_0
+  bytes: 491106
+  sha256: 31bf9ed6d9008ba1321e45878a7ffcb4f882a7f88e3db54cc33ab43e6d77a98c
+- file: scripts/multi_dataset_joint/images/visualization/dataset_0/fit.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: dataset_0
+  bytes: 782747
+  sha256: c460d64dbeb59ebe03c5ce6068d6b48dcf64f079179517d3f8bd77f2a5e9db5a
+- file: scripts/multi_dataset_joint/images/visualization/dataset_1/dataset.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: dataset_1
+  bytes: 505564
+  sha256: 6f66da9f34c620395b9b65892068d2fe41996d92cc4f10e9a337b6de24a02252
+- file: scripts/multi_dataset_joint/images/visualization/dataset_1/fit.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: dataset_1
+  bytes: 761643
+  sha256: a97b2472e94c01afbdfe60d5a5f2c8027484f181f5ca831749a89c0bb012f238
+- file: scripts/multi_dataset_joint/images/visualization/dataset_2/dataset.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: dataset_2
+  bytes: 486515
+  sha256: e5aef5a781768c777a1d67f876798f57eadfe79559d34d25e6b5988bfbf2e9cf
+- file: scripts/multi_dataset_joint/images/visualization/dataset_2/fit.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: dataset_2
+  bytes: 751788
+  sha256: 2e869724700c5a47fa1cea92672cff1231919170c81d2665e0f7f463b2a0b4e9
+- file: scripts/multi_dataset_joint/images/visualization/dataset_3/dataset.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: dataset_3
+  bytes: 516310
+  sha256: 4beed86d1fc54c97d7f3bdaf67c979ffd367f225905e7b69bf6315382207918a
+- file: scripts/multi_dataset_joint/images/visualization/dataset_3/fit.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: dataset_3
+  bytes: 764772
+  sha256: cbd77a5c36056dfefebcbe11f926331295921f03f7ebc5a6acd570d46cd19ae0
+- file: scripts/multi_dataset_joint/images/visualization/fit_combined.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: ''
+  bytes: 2728093
+  sha256: 475e35587892e4504988b452221e4380c57383b9df24eb0ce5fbea6bd9363bfa
+- file: scripts/multi_dataset_joint/images/visualization/fit_stack.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: ''
+  bytes: 820053
+  sha256: 7313dd0f31ecb8d943b7ad346ab9d77f2360262b86f8a914d6d772d06b2ce700
+- file: scripts/multi_dataset_joint/images/visualization/footprints.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: ''
+  bytes: 243207
+  sha256: 85d0eb6d7abbe1985ebac16ca644a955f0ff0702b619bee4fc4cd1c4c82a0bc3
+- file: scripts/multi_dataset_joint/images/visualization/inversion_joint.png
+  producer: scripts/multi_dataset_joint/visualization.py
+  domain: multi_dataset_joint
+  source: ''
+  bytes: 1494856
+  sha256: c60a700a9639127ae4de4cc8981d661c7fa4e1f2c7cf4b1c16e9aa2d7c16b53f
 - file: scripts/multi_galaxy/images/visualization/dataset.png
   producer: scripts/multi_galaxy/visualization.py
   domain: multi_galaxy

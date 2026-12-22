@@ -107,6 +107,12 @@ DATASETS: dict[str, dict[str, str]] = {
         "simulator": "multi_dataset",
         "sentinel": "r_data.fits",
     },
+    "multi_dataset_joint": {
+        "type": "multi_dataset_joint",
+        "name": "euclid",
+        "simulator": "multi_dataset_joint",
+        "sentinel": "data_3.fits",
+    },
     "weak": {"type": "weak", "name": "simple", "simulator": "weak", "sentinel": "dataset.json"},
 }
 

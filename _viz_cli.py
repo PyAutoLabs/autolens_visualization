@@ -113,6 +113,12 @@ DATASETS: dict[str, dict[str, str]] = {
         "simulator": "multi_dataset_joint",
         "sentinel": "data_3.fits",
     },
+    "multi_dataset_joint_colour": {
+        "type": "multi_dataset_joint_colour",
+        "name": "hst_f814w_f160w",
+        "simulator": "multi_dataset_joint_colour",
+        "sentinel": "data_3.fits",
+    },
     "weak": {"type": "weak", "name": "simple", "simulator": "weak", "sentinel": "dataset.json"},
 }
 

@@ -45,6 +45,8 @@ scripts/
   multi_dataset/visualization.py        VisualizerImaging per band: <band>/{dataset,fit}.png
   multi_dataset_joint/visualization.py  VisualizerImagingJoint, one Delaunay source from four exposures:
                                         joint figures + dataset_<i>/{dataset,fit}.png
+  multi_dataset_joint_colour/visualization.py  the same, for two exposures in each of two bands with a
+                                        colour regularization: adds source_colour.png
   weak/visualization.py                 VisualizerWeak
   misc/simulators/                      one simulator per dataset (regenerate datasets)
   misc/test/                            hermetic pytest for the gallery builder

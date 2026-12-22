@@ -39,6 +39,7 @@ mirroring `autolens_workspace` (a variant gets its own folder):
 | `cluster_macs_j0416` | `visualization.py` | Nine [MACS J0416 family diagnostics](scripts/cluster_macs_j0416/README.md), including catalogue-labelled source-plane fits and published image-plane offsets |
 | `multi_dataset` | `visualization.py` | `dataset.png` + `fit.png` per band |
 | `multi_dataset_joint` | `visualization.py` | a joint fit of four exposures: `fit_combined.png`, `fit_stack.png`, `inversion_joint.png`, `footprints.png`, and `dataset.png` + `fit.png` per exposure |
+| `multi_dataset_joint_colour` | `visualization.py` | a joint fit of two F814W and two F160W exposures, one source per band: the figures above and `source_colour.png` |
 | `weak` | `visualization.py` | `dataset.png` + `fit.png` |
 
 The simulated examples show what the visualizers (`VisualizerImaging`, `VisualizerInterferometer`,

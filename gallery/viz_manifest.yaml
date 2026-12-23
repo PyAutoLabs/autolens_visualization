@@ -2,12 +2,12 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-22'
+generated: '2026-12-23'
 rendered_with:
-  autolens: 2026.8.17.1
-  autogalaxy: 2026.8.17.1
-  autoarray: 2026.8.17.1
-  autofit: 2026.8.17.1
+  autolens: 2026.12.23.1
+  autogalaxy: 2026.12.23.1
+  autoarray: 2026.12.23.1
+  autofit: 2026.12.23.1
 figure_count: 131
 figures:
 - file: scripts/cluster/images/visualization/dataset.png
@@ -248,8 +248,8 @@ figures:
   producer: scripts/group/visualization.py
   domain: group
   source: ''
-  bytes: 1066877
-  sha256: bb1dfa92eab4c6f01538e188164163915ba54f0fd8e0f7d0db327a6c570c1be8
+  bytes: 1065276
+  sha256: 2742a1da21b05c677367d636e571c712b5f147b3b4408233d70b3f40f046b012
 - file: scripts/imaging/images/visualization/adapt_images.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -266,8 +266,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 1075431
-  sha256: 54afbb751ac39ac75dfa36525f83bf761fd63fc5191a1e4916d8baa1b993bf3f
+  bytes: 1074050
+  sha256: 7bd9bbdc4a0d12a67684cb501d05e1a699eae8b33887cc9fd3bc3ec9918e60ba
 - file: scripts/imaging/images/visualization/delaunay/fit_log10.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -332,8 +332,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 956325
-  sha256: a4bf858d3ac72f3e64191e95befafa69f774fb6e5acc993d0dba49acb1c740c1
+  bytes: 955168
+  sha256: 3920e42b403568caf1131ead14269f77d162f72f95c6b53ea9eab98f1415cb64
 - file: scripts/imaging/images/visualization/parametric/fit_log10.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -536,8 +536,8 @@ figures:
   producer: scripts/multi_dataset/visualization.py
   domain: multi_dataset
   source: g
-  bytes: 749711
-  sha256: 47ddef738b6ef9e03a137ade49718440e93e8d444fda2275700ce9c0ba2e10d8
+  bytes: 748447
+  sha256: fcb4bcfc5424c6943b66eb91c6f8904d11dea977bca4cef45c937a2b858c6050
 - file: scripts/multi_dataset/images/visualization/r/dataset.png
   producer: scripts/multi_dataset/visualization.py
   domain: multi_dataset
@@ -548,8 +548,8 @@ figures:
   producer: scripts/multi_dataset/visualization.py
   domain: multi_dataset
   source: r
-  bytes: 635620
-  sha256: 8ecc7e7306080700631e5251dfc6a98a773e88dceb870cfbd898d245ad314ed2
+  bytes: 634364
+  sha256: 2f8c2ffa4e6c0dea9c7b6f57fbf7cff411749de7e4b7dce22692b7869769ede0
 - file: scripts/multi_dataset_joint/images/visualization/dataset_0/dataset.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
@@ -560,8 +560,8 @@ figures:
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
   source: dataset_0
-  bytes: 782747
-  sha256: c460d64dbeb59ebe03c5ce6068d6b48dcf64f079179517d3f8bd77f2a5e9db5a
+  bytes: 782382
+  sha256: b3b6046107df24941d20509d9cc932ca7e07b72a494807d11bc495f8b219e06c
 - file: scripts/multi_dataset_joint/images/visualization/dataset_1/dataset.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
@@ -572,14 +572,14 @@ figures:
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
   source: dataset_1
-  bytes: 761643
-  sha256: a97b2472e94c01afbdfe60d5a5f2c8027484f181f5ca831749a89c0bb012f238
+  bytes: 762059
+  sha256: 3162e10d06cf4e0b5b69799173bde78c0f917d4a8c6e3a7807d377a17e5908fc
 - file: scripts/multi_dataset_joint/images/visualization/dataset_2/dataset.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
   source: dataset_2
-  bytes: 486515
-  sha256: e5aef5a781768c777a1d67f876798f57eadfe79559d34d25e6b5988bfbf2e9cf
+  bytes: 486505
+  sha256: 7ec2662359a1773fa1107b68bb2d82df08ab2496c1ed2199803ca25418b3d9c7
 - file: scripts/multi_dataset_joint/images/visualization/dataset_2/fit.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
@@ -596,20 +596,20 @@ figures:
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
   source: dataset_3
-  bytes: 764772
-  sha256: cbd77a5c36056dfefebcbe11f926331295921f03f7ebc5a6acd570d46cd19ae0
+  bytes: 765114
+  sha256: eb841161f81a9aaa4758d26264b4fa4b101a494a7bbf0bc6c56c1a135e692e10
 - file: scripts/multi_dataset_joint/images/visualization/fit_combined.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
   source: ''
-  bytes: 2728093
-  sha256: 475e35587892e4504988b452221e4380c57383b9df24eb0ce5fbea6bd9363bfa
+  bytes: 2728993
+  sha256: 270585fea29f2bd302417b36ecefbcb6e35d941b97d226576aab7c75b4b67b22
 - file: scripts/multi_dataset_joint/images/visualization/fit_stack.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
   source: ''
-  bytes: 820053
-  sha256: 7313dd0f31ecb8d943b7ad346ab9d77f2360262b86f8a914d6d772d06b2ce700
+  bytes: 822897
+  sha256: c86e8eac1f35d3438bff1405b5a4d8e747bc149d19121e73ed85120ddd0b6013
 - file: scripts/multi_dataset_joint/images/visualization/footprints.png
   producer: scripts/multi_dataset_joint/visualization.py
   domain: multi_dataset_joint
@@ -710,8 +710,8 @@ figures:
   producer: scripts/multi_galaxy/visualization.py
   domain: multi_galaxy
   source: ''
-  bytes: 961010
-  sha256: 9ab8338574306e952b61c10e7adf65f45bf66a1e59e867b291b57e361554b8f0
+  bytes: 959729
+  sha256: 3f3531abf704be8d6cb007e6d908bcd3461a0b59c4db9a59d7c68ab67f91ee1f
 - file: scripts/point_source_image_chi_squared/images/visualization/dataset.png
   producer: scripts/point_source_image_chi_squared/visualization.py
   domain: point_source_image_chi_squared

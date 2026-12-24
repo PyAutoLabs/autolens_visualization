@@ -2,12 +2,12 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-23'
+generated: '2026-12-24'
 rendered_with:
-  autolens: 2026.12.23.1
-  autogalaxy: 2026.12.23.1
-  autoarray: 2026.12.23.1
-  autofit: 2026.12.23.1
+  autolens: 2026.12.24.1
+  autogalaxy: 2026.12.24.1
+  autoarray: 2026.12.24.1
+  autofit: 2026.12.24.1
 figure_count: 131
 figures:
 - file: scripts/cluster/images/visualization/dataset.png
@@ -632,26 +632,26 @@ figures:
   producer: scripts/multi_dataset_joint_colour/visualization.py
   domain: multi_dataset_joint_colour
   source: dataset_0
-  bytes: 1009483
-  sha256: 4205f3efabadd301a1282d8e465250d5173a4f1e298bce72a392d45a5e3feb50
+  bytes: 1010015
+  sha256: eb2251868cad4e41c98feae7dda6a72569314a12b0e911c80c96113e227908b8
 - file: scripts/multi_dataset_joint_colour/images/visualization/dataset_1/dataset.png
   producer: scripts/multi_dataset_joint_colour/visualization.py
   domain: multi_dataset_joint_colour
   source: dataset_1
-  bytes: 644782
-  sha256: 34de11db083b3201ddcd6de0fcd98c1439b329c273de89392b3456f5d1a01fa3
+  bytes: 644781
+  sha256: b3ba6094d0ee3f2ba742afe8d5e511ea5616587cf3fc02bb9a1f3078f44964ae
 - file: scripts/multi_dataset_joint_colour/images/visualization/dataset_1/fit.png
   producer: scripts/multi_dataset_joint_colour/visualization.py
   domain: multi_dataset_joint_colour
   source: dataset_1
-  bytes: 975689
-  sha256: 3dab4ce93bb61450aca7a25d3af99c400f074886070a3de0fa870076d4511267
+  bytes: 975724
+  sha256: 6b019e5dd7f5ed0c437d6be10d1dfded8326dc04204e4a111e3eec1428de52e1
 - file: scripts/multi_dataset_joint_colour/images/visualization/dataset_2/dataset.png
   producer: scripts/multi_dataset_joint_colour/visualization.py
   domain: multi_dataset_joint_colour
   source: dataset_2
-  bytes: 397555
-  sha256: be3d1a46181c12b83188a8c32d16ba4329f3c9ea0dd27840ebb5da8b1eb222cd
+  bytes: 397545
+  sha256: 45f407326f953dbb1bd11c5d134518fb189344319727378523a668cc6dc48596
 - file: scripts/multi_dataset_joint_colour/images/visualization/dataset_2/fit.png
   producer: scripts/multi_dataset_joint_colour/visualization.py
   domain: multi_dataset_joint_colour
@@ -674,14 +674,14 @@ figures:
   producer: scripts/multi_dataset_joint_colour/visualization.py
   domain: multi_dataset_joint_colour
   source: ''
-  bytes: 3257356
-  sha256: f54d17d72701636d75d0fbbc2c0ba93b451b1c1059dbdb6f9dc8ff893ef0cfee
+  bytes: 3259206
+  sha256: 6b287f8b84e517266b558d80d87d407b8920ce681aca27aac6d75564d51369bb
 - file: scripts/multi_dataset_joint_colour/images/visualization/fit_stack.png
   producer: scripts/multi_dataset_joint_colour/visualization.py
   domain: multi_dataset_joint_colour
   source: ''
-  bytes: 1847554
-  sha256: f63effe307d389227432b73d7488a2637e040382c14901986b7055a22d44b620
+  bytes: 1847971
+  sha256: 605f80e91e07f4871d0e7efa98b040405ab5f98f6709ae7956f68333d8e3dc9a
 - file: scripts/multi_dataset_joint_colour/images/visualization/footprints.png
   producer: scripts/multi_dataset_joint_colour/visualization.py
   domain: multi_dataset_joint_colour

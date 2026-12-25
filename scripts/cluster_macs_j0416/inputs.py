@@ -78,7 +78,8 @@ def load_model():
         x = -(float(ra) - ra0) * np.cos(np.deg2rad(dec0)) * 3600
         families[m[1]].append((ident, y, x, float(a), float(z)))
     zmax = max(rows[0][4] for rows in families.values())
-    cosmology = dict(H0=70.0, Om0=0.3)
+    # Lenstool's cosmology, which has no neutrinos. The mass profiles use that of the tracer.
+    cosmology = al.cosmo.FlatLambdaCDM(H0=70.0, Om0=0.3, m_nu=0.0)
     lenses = []
     for block in re.findall(r"potentiel\s+\S+\s*\n(.*?)\bend\b", text, re.S):
         v = {row[0]: float(row[1]) for line in block.splitlines() if len(row := line.split()) == 2}
@@ -94,7 +95,6 @@ def load_model():
             r_cut=v["cut_radius"],
             redshift_object=z,
             redshift_source=zmax,
-            **cosmology,
         )
         lenses.append(al.Galaxy(redshift=z, mass=mass))
     datasets = {}
@@ -121,7 +121,7 @@ def load_model():
         raise ValueError("Unexpected coverage in MACS J0416 tables")
     return (
         datasets,
-        al.Tracer(galaxies=lenses + sources, cosmology=al.cosmo.FlatLambdaCDM(**cosmology)),
+        al.Tracer(galaxies=lenses + sources, cosmology=cosmology),
         offsets,
         (ra0, dec0),
     )
